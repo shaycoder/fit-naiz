@@ -1,0 +1,49 @@
+.bottom-sec {
+    background: linear-gradient(45deg, #F9FCFF, #DEE4EA);
+    &__title {
+        text-align: left;
+        margin: 1.2rem 0 3rem 0;
+        font-size: 1.6rem;
+        font-weight: bold;
+        @mixin atMedium {
+            font-size: 3rem;
+        }
+        color: $black;
+    }
+
+    .video {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: 1fr 1fr;
+        }
+        gap: 2rem;
+        @mixin atMedium {
+            padding: 2rem;
+        }
+    }
+
+    .video-text-wrapper {
+        @mixin atMedium {
+            padding: 1.5rem;
+        }
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        
+        p {
+            margin: 1.2rem;
+        }
+    }
+
+    iframe {
+        height: 400px;
+       /* border-top-right-radius: 15%;*/
+       @mixin forSmall {
+        padding: 0 1rem;
+       }
+    }
+
+    p {
+        margin: 1.2rem;
+    }
+}

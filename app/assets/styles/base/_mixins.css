@@ -1,0 +1,41 @@
+@define-mixin atSmall {
+    @media (min-width: 530px) {
+        @mixin-content;
+    }
+}
+
+@define-mixin forSmall {
+    @media (max-width: 530px) {
+        @mixin-content;
+    }
+}
+
+@define-mixin atMedium {
+    @media (min-width: 800px) {
+        @mixin-content;
+    }
+}
+
+@define-mixin atLarge {
+    @media (min-width: 1010px) {
+        @mixin-content;
+    }
+}
+
+@define-mixin textGradient {
+    background: -webkit-linear-gradient(#7EE8FA, #EEC0C6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@define-mixin whiteGradient {
+    background: -webkit-linear-gradient($white, $lightgrey, $white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+@define-mixin blackGradient {
+    background: -webkit-linear-gradient(#000, #252525);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}

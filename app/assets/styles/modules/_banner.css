@@ -1,0 +1,119 @@
+/*.banner {
+    display: grid;
+    @mixin atMedium {
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+    }
+    /*background: url('./assets/images/bg2.jpg') no-repeat center;
+    background-size: cover;*/    
+    /*height: 100vh;
+    /*background: linear-gradient(45deg, #F9FCFF, #DEE4EA);*/
+    /*background: linear-gradient(45deg, #7EE8FA, #EEC0C6);
+    background: linear-gradient(45deg, #E0D2C7, #EEC0C6);
+    background-color: $black;
+    &__desc {
+        display: flex;
+        justify-content: flex-start;
+        @mixin atMedium {
+            justify-content: center;
+        }
+        align-items: flex-start;
+        flex-direction: column;
+        @mixin forSmall {
+            order: 2;
+        }
+
+        h1 {
+            margin-bottom: 1.2rem;
+            font-size: 2rem;
+            line-height: 1.4;
+            @mixin atMedium {
+                margin-bottom: .5rem;
+                font-size: 5rem;
+                line-height: 1.4;
+            }
+            @mixin textGradient;
+        }
+
+        p {
+            color: #c5f6ff;
+        }
+    }
+
+    &__img {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        @mixin forSmall {
+            order: 1;
+        }
+    }
+}*/
+
+.banner {
+    display: flex;
+    flex-direction: column;
+    /*background: url('./assets/images/bg2.jpg') no-repeat center;
+    background-size: cover;*/    
+    @mixin atMedium {
+        height: 100vh;
+    }
+    /*background: linear-gradient(45deg, #F9FCFF, #DEE4EA);*/
+    /*background: linear-gradient(45deg, #7EE8FA, #EEC0C6);
+    background: linear-gradient(45deg, #E0D2C7, #EEC0C6);*/
+    background-color: $black;
+
+    &__info {
+        display: grid;
+        margin: 2.5rem 0;
+        @mixin atMedium {
+            grid-template-columns: 1fr 1fr;
+            gap: .5rem;
+            padding: 3rem;
+            margin: 2rem;
+        }
+
+        h1 {
+            margin-bottom: 1.2rem;
+            font-size: 2rem;
+            line-height: 1.4;
+            margin-top: 5rem;
+            @mixin atMedium {
+                margin-top: 0;
+                margin-bottom: .5rem;
+                font-size: 5rem;
+                line-height: 1.4;
+            }
+           
+        }
+
+        .clr-text {
+            @mixin textGradient;
+        }
+
+        div {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            margin-top: 2rem;
+            padding: 0;
+
+            a {
+                align-items: flex-start;
+            }
+            p {
+                color: #c5f6ff;
+            }
+        }        
+    }
+
+    &__image {
+        img {
+            @mixin atMedium {
+                width: 100%;
+                height: 39vh;
+                object-fit: cover;
+            }            
+        }
+    }
+}

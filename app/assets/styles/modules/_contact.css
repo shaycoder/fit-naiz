@@ -1,0 +1,70 @@
+.contact-section {
+    /*background: url('./assets/images/bg2.jpg') no-repeat center;
+    background-size: cover;*/
+    background: linear-gradient(45deg, #F9FCFF, #DEE4EA);
+}
+
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    h2 {
+        color: $black;
+    }
+
+    p {
+        color: $black;
+        margin-bottom: 1.5rem;
+        margin-inline: 1rem;
+        @mixin atMedium {
+            margin-inline: 6.25rem;
+            margin-bottom: 3.5rem;
+        }
+    }
+
+    .contact-item {
+        display: flex;
+        flex-direction: column;
+        width: 70vw;
+        @mixin atMedium {
+            width: 40vw;
+        }
+        margin-bottom: 1rem;
+
+        label {
+            padding: .75rem 0;
+            font-size: 1rem;
+            font-weight: 500;
+            color: $black;
+            
+            @mixin atMedium {
+                font-size: 1.19rem;
+            }
+        }
+
+        &__input {
+            border: none;
+            outline: none;
+            padding: .70rem 1rem;
+            font-size: .95rem;
+
+            @mixin atMedium {
+                font-size: 1.1rem;
+                padding: .75rem 1.2rem;
+            }
+            border-radius: 5px;
+            
+        }
+
+        &__btn {
+            margin-top: 3rem;
+            align-self: center;
+            padding-block: .7rem;
+        }
+    }
+}
+
+
+

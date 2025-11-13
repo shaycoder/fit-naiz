@@ -1,0 +1,35 @@
+.features {
+    background-color: $black;
+    &__title {
+        text-align: left;
+        margin: 1.2rem 0 3rem 0;
+        font-size: 1.6rem;
+        font-weight: bold;
+        @mixin atMedium {
+            font-size: 3rem;
+        }
+        @mixin textGradient;
+    }
+
+    &__item {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: 1fr 2fr 1fr;
+            gap: .2rem;
+        }
+
+        &__top {
+            /*display: flex;
+            flex-direction: column;
+            gap: 2rem;*/
+            padding: 2.5rem 0;
+            @mixin atMedium {
+                padding: 0 3.5rem;
+            }
+
+            p {
+                color: #c5f6ff;
+            }
+        }
+    }
+}

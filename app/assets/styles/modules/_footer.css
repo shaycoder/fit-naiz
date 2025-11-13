@@ -1,0 +1,91 @@
+footer {
+    /*background: linear-gradient(45deg, #F9FCFF, #DEE4EA);*/
+    background-color: $black;
+    padding-top: 1rem;
+    @mixin atMedium {
+        padding: 6.25rem 5rem 1.25rem 5rem;
+    }
+}
+
+.footer {
+    display: block;
+    text-align: center;
+
+    @mixin atMedium {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__top {
+        display: grid;
+        margin-inline: auto;
+        padding-bottom: 1rem;
+        place-items: center;
+        @mixin atMedium {
+            grid-template-columns: 1fr 3fr;
+            gap: 1rem;
+            padding-bottom: 3rem;
+        }
+
+        p {
+            color: $white;
+        }
+    }
+
+    &__logo {
+        width: 150px;
+        margin: 0 auto 1.5rem auto;
+    }
+
+    &__info {
+        display: flex;
+        justify-content: space-evenly;   
+        align-items: center;
+        flex-direction: column;
+        padding-bottom: 1.5rem;
+        gap: 2.5rem;
+        @mixin atMedium {
+            align-items: flex-start;
+            flex-direction: row;
+        }
+        @mixin forSmall {
+            margin-top: 2rem;
+        }
+
+        p, span {
+            @mixin textGradient;
+        }
+    }
+}
+
+.footer > div {
+    margin-top: 2.5rem;
+    @mixin atMedium {
+        margin-top: 0;
+    }
+}
+
+.footer > div > span {
+    margin: 1rem 0;
+}
+
+.footer-text {
+    text-align: center;
+    padding: 20px 5px 5px 5px;
+    color: $lightgrey;
+
+    p {
+        @mixin textGradient;
+    }
+}
+
+.fa-clr {
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+    @mixin textGradient;
+}
+
+.text-bold {
+    font-size: 1.35rem;
+    @mixin whiteGradient;
+}

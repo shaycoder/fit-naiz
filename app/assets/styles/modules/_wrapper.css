@@ -1,0 +1,7 @@
+.wrapper {
+    padding: 2rem;
+
+    @mixin atMedium {
+        padding: 3.125rem 6.25rem;
+    }
+}

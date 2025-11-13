@@ -1,0 +1,131 @@
+html {
+    scroll-behavior: smooth;
+}
+
+html, body {
+    overflow-x: hidden; 
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nunito Sans', serif;
+}
+
+img {
+    max-width: 100%;
+    height: auto; 
+}
+
+* {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    font-size: 1.35rem;
+}
+
+h1, h2 {
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Times New Roman', serif;
+}
+
+h2 {
+    text-align: center;
+    margin: 1.2rem 0 3rem 0;
+    font-size: 1.6rem;
+    @mixin atMedium {
+        font-size: 2.2rem;
+    }
+}
+
+p {
+    font-size: 1.15rem;
+    @mixin atMedium {
+        font-size: 1.2rem;
+    }
+    color: $black;
+}
+
+/*ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}*/
+
+ul {
+    list-style: none;
+    padding: 0 2px;
+}
+
+li {
+    font-size: 1.05rem;
+    @mixin atMedium {
+        font-size: 1.2rem;
+    }
+    padding: 15px;
+    line-height: 1.6;
+    color: #c5f6ff;
+}
+
+.go-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    @mixin atMedium {
+        right: 30px;
+    }
+    z-index: 99;
+    font-size: 1.5rem;
+
+    a {
+       color: $gold;
+    }
+}
+
+.span-bl-mb {
+    display: inline-block;
+    margin-bottom: 0.5rem;
+    color: $white;
+}
+
+.who-btn {
+    border-radius: 50px;
+    padding: .6rem 1.2rem;
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-top: 1rem;
+    background: linear-gradient(45deg, #000, #08090a);
+    /*@mixin whiteGradient;*/
+    color: #c5f6ff;
+    box-shadow: 0px 2px 20px 5px #97B1BF;
+    cursor: pointer;
+    border: none;    
+    transition: transform .5s ease-out;
+    
+    &:hover {
+        /*background: linear-gradient(45deg, #F9FCFF, #DEE4EA);
+        @mixin blackGradient;*/
+        /*@mixin textGradient;*/
+        box-shadow: none;
+        background: linear-gradient(45deg, #F9FCFF, #DEE4EA);
+        color: $black;
+        text-decoration: none;
+    }
+}
+
+.swiper-pagination-bullet, .swiper-pagination-bullet-active {
+    background: #000 !important;
+}
+
+#filters {
+    @mixin forSmall {
+        height: 10vh;
+    }
+}

@@ -1,0 +1,34 @@
+.about {
+    /*background: url('./assets/images/bg5.jpg') no-repeat center;
+    background-size: cover;*/
+    background: linear-gradient(45deg, #F9FCFF, #DEE4EA);
+    color: $black;
+
+    h2 {
+        color: $black;
+    }
+
+    h3 {
+        margin-top: 3rem;
+        margin-bottom: 1.2rem;
+        color: $black;
+        @mixin forSmall {
+            font-size: 1.3rem;
+        }
+    }
+
+    &__imgs {
+        display: grid;
+        gap: 2rem;
+        padding: .5rem;
+        @mixin atMedium {
+            grid-template-columns: 1fr 1fr 1fr;
+            padding: 1.5rem;
+        }        
+    }
+}
+
+.mid-section {
+    padding: 3.35rem 6.5rem;
+    margin-block: 5rem;
+}
